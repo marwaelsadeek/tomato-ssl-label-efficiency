@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article below."
+title: "Self-Supervised Pre-training for Label-Efficient Tomato Leaf Disease Classification: code and results"
+authors:
+  - family-names: Abd El-Hafeez
+    given-names: Tarek
+  - family-names: Hassan
+    given-names: Esraa
+  - family-names: Elseddik
+    given-names: Marwa
+  - family-names: Shams
+    given-names: Mahmoud Y.
+license: MIT
+preferred-citation:
+  type: article
+  title: "Self-Supervised Pre-training for Label-Efficient Tomato Leaf Disease Classification: Comparing SimCLR, BYOL and SimSiam from Laboratory to Field Images"
+  authors:
+    - family-names: Abd El-Hafeez
+      given-names: Tarek
+    - family-names: Hassan
+      given-names: Esraa
+    - family-names: Elseddik
+      given-names: Marwa
+    - family-names: Shams
+      given-names: Mahmoud Y.
+  journal: "Neural Computing and Applications (submitted)"
+  year: 2026
