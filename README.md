@@ -2,7 +2,7 @@
 
 Code and full results for the article
 **"Self-Supervised Pre-training for Label-Efficient Tomato Leaf Disease Classification: Comparing SimCLR, BYOL and SimSiam from Laboratory to Field Images"**
-(T. Abd El-Hafeez, E. Hassan, M. Elseddik, M. Y. Shams; submitted to *Neural Computing and Applications*).
+(T. Abd El-Hafeez, E. Hassan,M. Y. Shams,M. Elseddik).
 
 We pre-train EfficientNet-B0 with SimCLR, BYOL and SimSiam on unlabelled tomato leaf images. We compare them with ImageNet and random initialisation and with frozen foundation models (DINOv2-S/B, CLIP ViT-B/16). The evaluation covers 1–100 % labels, linear probing, fine-tuning and LP-FT, and laboratory-to-field transfer on PlantDoc. It also reports model cost. Every number is the mean of 5 seeds, with paired t-tests and Holm correction.
 
