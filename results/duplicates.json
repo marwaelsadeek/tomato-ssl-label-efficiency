@@ -1,0 +1,129 @@
+{
+  "n_train_images": 10000,
+  "n_test_images": 1000,
+  "test_exact_hash_match_in_train": 1,
+  "test_near_duplicate_in_train_hamming_le_4": 23,
+  "exact_hash_duplicates_within_train": 142,
+  "examples": [
+    {
+      "test": "DATA_DIR/val/Tomato___healthy/1af0bfe1-4bcf-4b8b-be66-5d0953eb647e___GH_HL Leaf 482.2.JPG",
+      "train": "DATA_DIR/train/Tomato___healthy/cfd491d6-4af5-4728-8f0e-0d330a07174a___GH_HL Leaf 482.2.JPG",
+      "hamming": 0,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Late_blight/1f2dc4ae-5264-443a-a103-67fafb37bc70___GHLB_PS Leaf 26.1 Day 16.jpg",
+      "train": "DATA_DIR/train/Tomato___Late_blight/b68b50e0-52b1-4ba0-98df-8080ffaf3a70___GHLB_PS Leaf 26 Day 16.jpg",
+      "hamming": 1,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Spider_mites Two-spotted_spider_mite/1ba7b39c-c687-42da-b283-edf7a03b17b7___Com.G_SpM_FL 9484.JPG",
+      "train": "DATA_DIR/train/Tomato___Spider_mites Two-spotted_spider_mite/b1cb2b7a-afaf-4876-8fc0-25e9dce591a8___Com.G_SpM_FL 9264.JPG",
+      "hamming": 3,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Target_Spot/1c051bf2-9fb9-4d1f-b5c3-d813c0278aca___Com.G_TgS_FL 9683.JPG",
+      "train": "DATA_DIR/train/Tomato___Spider_mites Two-spotted_spider_mite/e136c0bb-0587-431b-b412-0abe8eea294a___Com.G_SpM_FL 8919.JPG",
+      "hamming": 3,
+      "same_class": false
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Bacterial_spot/0b37769a-a451-4507-a236-f46348e3a9ac___GCREC_Bact.Sp 3265.JPG",
+      "train": "DATA_DIR/train/Tomato___Tomato_Yellow_Leaf_Curl_Virus/d621bc08-7de4-48ee-bfae-80e579a1effa___YLCV_GCREC 2721.JPG",
+      "hamming": 3,
+      "same_class": false
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Bacterial_spot/1ee0cf88-307d-4c0c-af30-6031c2cbd256___GCREC_Bact.Sp 5840.JPG",
+      "train": "DATA_DIR/train/Tomato___Bacterial_spot/7410937a-85f8-48ae-bebf-eed37eddf361___GCREC_Bact.Sp 5858.JPG",
+      "hamming": 4,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Bacterial_spot/1c5d49ef-1d7e-4b76-b33a-da162fe99eb2___GCREC_Bact.Sp 3506.JPG",
+      "train": "DATA_DIR/train/Tomato___Bacterial_spot/268422eb-2e4a-433b-bad2-d5e63a5e765d___GCREC_Bact.Sp 3466.JPG",
+      "hamming": 4,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Bacterial_spot/0ed4877b-be80-4b85-8754-ac13d794ca2f___GCREC_Bact.Sp 6198.JPG",
+      "train": "DATA_DIR/train/Tomato___Bacterial_spot/f14581e5-cc67-403d-a4f3-7f0be31b4899___GCREC_Bact.Sp 3497.JPG",
+      "hamming": 4,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Bacterial_spot/1e0582c9-3b55-4aaf-b63b-f223c13eac86___GCREC_Bact.Sp 5571.JPG",
+      "train": "DATA_DIR/train/Tomato___Bacterial_spot/c07fc97b-6fd7-4e55-a6e4-698184dbc5b8___GCREC_Bact.Sp 5686.JPG",
+      "hamming": 4,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Bacterial_spot/1f20e293-16a2-4910-aa0a-b77268ff20a0___GCREC_Bact.Sp 3073.JPG",
+      "train": "DATA_DIR/train/Tomato___Bacterial_spot/de0200a0-173c-401f-827b-2a12d639a744___GCREC_Bact.Sp 3072.JPG",
+      "hamming": 4,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Bacterial_spot/1ff93f22-ad6e-4c74-a677-90e88d1b93df___GCREC_Bact.Sp 3532.JPG",
+      "train": "DATA_DIR/train/Tomato___Bacterial_spot/4126165c-f9e0-4a17-9d87-d41bf356afb9___GCREC_Bact.Sp 3517.JPG",
+      "hamming": 4,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Bacterial_spot/1f6a4e82-1d08-48d0-a488-1a787c854484___GCREC_Bact.Sp 5905.JPG",
+      "train": "DATA_DIR/train/Tomato___Target_Spot/efc39e99-aec6-4afa-b32a-85f09083c313___Com.G_TgS_FL 8051.JPG",
+      "hamming": 4,
+      "same_class": false
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Tomato_mosaic_virus/0a91f50b-1263-4b2c-a8c1-f2a6025b82f3___PSU_CG 2136.JPG",
+      "train": "DATA_DIR/train/Tomato___Tomato_mosaic_virus/860780b3-9c8b-4f90-9010-ac255e953784___PSU_CG 2150.JPG",
+      "hamming": 4,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Bacterial_spot/1eb09166-61e7-4816-9a48-4d7afaa25a86___GCREC_Bact.Sp 3310.JPG",
+      "train": "DATA_DIR/train/Tomato___Early_blight/70d0d259-85a6-4be5-8d47-dba059c5c259___RS_Erly.B 7539.JPG",
+      "hamming": 4,
+      "same_class": false
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Septoria_leaf_spot/0b23b869-cfa6-40d7-a683-f4637d91ebff___Matt.S_CG 1286.JPG",
+      "train": "DATA_DIR/train/Tomato___Septoria_leaf_spot/ffbb4b17-6760-48fd-bbfa-70120a53db86___Matt.S_CG 1284.JPG",
+      "hamming": 4,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Tomato_Yellow_Leaf_Curl_Virus/1b99da77-2a28-4ee4-8ef6-e86b78aa35aa___YLCV_NREC 0232.JPG",
+      "train": "DATA_DIR/train/Tomato___Tomato_Yellow_Leaf_Curl_Virus/ef41ba00-6d39-4686-9916-9c94a08b070c___YLCV_NREC 2859.JPG",
+      "hamming": 4,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Bacterial_spot/0e591ff9-a58f-4748-ac0f-984233f441af___GCREC_Bact.Sp 3292.JPG",
+      "train": "DATA_DIR/train/Tomato___Bacterial_spot/af8921c3-e3f5-434f-a391-cde9cb1fa956___GCREC_Bact.Sp 3384.JPG",
+      "hamming": 4,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Spider_mites Two-spotted_spider_mite/0e74fa9e-a63f-46b3-a976-46510e7fdfba___Com.G_SpM_FL 8579.JPG",
+      "train": "DATA_DIR/train/Tomato___Spider_mites Two-spotted_spider_mite/e8eacb74-00fe-4e44-beec-f29c4bb58c58___Com.G_SpM_FL 8479.JPG",
+      "hamming": 4,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Bacterial_spot/1a017b74-a549-433b-979b-3e3ace67b50d___GCREC_Bact.Sp 5715.JPG",
+      "train": "DATA_DIR/train/Tomato___Bacterial_spot/eb8f68ec-bc5c-4413-8b9d-096ddd2d2a3a___GCREC_Bact.Sp 6382.JPG",
+      "hamming": 4,
+      "same_class": true
+    },
+    {
+      "test": "DATA_DIR/val/Tomato___Bacterial_spot/0ab41c2e-c6fc-4ef1-9ffb-ce1b241d32be___GCREC_Bact.Sp 3426.JPG",
+      "train": "DATA_DIR/train/Tomato___Tomato_Yellow_Leaf_Curl_Virus/e29e518d-b7e4-4203-a815-b74bebc552fe___YLCV_NREC 0190.JPG",
+      "hamming": 4,
+      "same_class": false
+    }
+  ]
+}

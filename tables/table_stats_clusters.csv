@@ -1,0 +1,4 @@
+Backbone,Silhouette score (test set)
+Random init,-0.09330309182405472
+ImageNet,0.03347128629684448
+SimCLR (ours),0.13750338554382324
