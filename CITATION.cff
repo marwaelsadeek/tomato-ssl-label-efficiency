@@ -6,10 +6,10 @@ authors:
     given-names: Tarek
   - family-names: Hassan
     given-names: Esraa
-  - family-names: Elseddik
-    given-names: Marwa
   - family-names: Shams
     given-names: Mahmoud Y.
+ - family-names: Elseddik
+    given-names: Marwa
 license: MIT
 preferred-citation:
   type: article
